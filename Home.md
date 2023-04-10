@@ -11,7 +11,7 @@
 
 1. [Proje Planı]()
 2. [Gereksinim Analizi]()
-3. [Durum Diyagramı]()
+3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/chess/wiki/Durum-Diyagram%C4%B1)
 4. [Durum Senaryoları]()
 5. [Veritabanı Diyagramı]()
 6. [Front-End]()
