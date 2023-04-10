@@ -15,7 +15,7 @@
 4. [Durum Senaryoları]()
 5. [Veritabanı Diyagramı]()
 6. [Front-End]()
-7. [Back-End]()
+7. [Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/chess/wiki/Back-End)
 8. [Test]()
 9. [Geliştirici ve Kullanıcı Dokümantasyonları]()
 10. [Sunum]()
