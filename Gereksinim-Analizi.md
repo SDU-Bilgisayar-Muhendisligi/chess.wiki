@@ -13,4 +13,4 @@
 
 ### Gereksinim Dağılımları
 
-[Ramazan ÇELİK]()
+[Ramazan ÇELİK](https://github.com/SDU-Bilgisayar-Muhendisligi/chess/wiki/celikgereksinimler)
