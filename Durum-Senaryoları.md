@@ -1,1 +1,1 @@
-[Ramazan ÇELİK Durum Senaryo]()
+[Ramazan ÇELİK Durum Senaryo](https://github.com/SDU-Bilgisayar-Muhendisligi/chess/wiki/celiksenaryo)
