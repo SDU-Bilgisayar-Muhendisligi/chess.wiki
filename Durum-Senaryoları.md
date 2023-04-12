@@ -1,1 +1,1 @@
-.
+[Ramazan ÇELİK Durum Senaryo]()
