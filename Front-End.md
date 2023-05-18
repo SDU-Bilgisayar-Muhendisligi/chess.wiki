@@ -13,5 +13,5 @@
 
 [https://chessapp-app.netlify.app/](https://chessapp-app.netlify.app/)
 
-Frontend çatısı : React
+Frontend çatısı : React   
 CSS framework olarak : Tailwind CSS ve daisyui kütüphanesi kullanılmıştır
