@@ -1,1 +1,1 @@
-[.](https://chessapp-app.netlify.app/)
+[https://chessapp-app.netlify.app/](https://chessapp-app.netlify.app/)
