@@ -1,1 +1,1 @@
-.
+[https://celik.gitbook.io/chess/](https://celik.gitbook.io/chess/)
